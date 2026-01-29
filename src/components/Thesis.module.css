@@ -1,0 +1,14 @@
+.section {
+  scroll-margin-top: 4rem;
+  padding: 1.25rem 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.thesis {
+  margin: 0;
+  max-width: 52rem;
+  font-size: 1.1rem;
+  line-height: 1.6;
+  font-weight: 500;
+  color: var(--text);
+}

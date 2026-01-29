@@ -1,0 +1,75 @@
+/*
+ * New York City official flag colors (vertical stripes: blue, white, orange).
+ * Blue: #003884 | White: #FFFFFF | Orange: #FF6600
+ * Source: NYC flag, adopted 1915; colors from Dutch Prince's flag (New Amsterdam 1625).
+ * Ref: flagcolorcodes.com/new-york
+ */
+:root {
+  /* NYC flag palette */
+  --nyc-blue: #003884;
+  --nyc-white: #ffffff;
+  --nyc-orange: #ff6600;
+
+  /* Light theme using NYC colors */
+  --bg: #ffffff;
+  --bg-header: var(--nyc-blue);
+  --bg-card: #f7f9fc;
+  --bg-th: #e8eef5;
+  --bg-hover: #e8eef5;
+  --border: #d1dce8;
+  --text: #001e3c;
+  --text-muted: #4a6578;
+  --accent: var(--nyc-orange);
+  --accent-fg: var(--nyc-white);
+  --header-fg: var(--nyc-white);
+  --header-fg-muted: rgba(255, 255, 255, 0.85);
+
+  /* Badges (blue/orange family, readable on light) */
+  --badge-bg: #e8eef5;
+  --badge-tech: #003884;
+  --badge-tech-fg: #e8eef5;
+  --badge-biz: #0047a0;
+  --badge-biz-fg: #e8eef5;
+  --badge-pub: #0052b8;
+  --badge-pub-fg: #e8eef5;
+  --badge-trades: #c45200;
+  --badge-trades-fg: #fff5eb;
+  --badge-front: #4a6578;
+  --badge-front-fg: #e8eef5;
+  --badge-exceeds: #c23000;
+  --badge-exceeds-fg: #fff0eb;
+  --badge-ok: #0d6b2c;
+  --badge-ok-fg: #e8f5ec;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: 'DM Sans', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  font-size: 16px;
+  line-height: 1.5;
+  color: var(--text);
+  background: var(--bg);
+  -webkit-font-smoothing: antialiased;
+}
+
+a {
+  color: inherit;
+}
+
+button {
+  font-family: inherit;
+}
+
+@media (max-width: 640px) {
+  body {
+    font-size: 15px;
+  }
+}

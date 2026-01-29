@@ -1,0 +1,49 @@
+.section {
+  scroll-margin-top: 4rem;
+}
+
+.title {
+  margin: 0 0 1rem;
+  font-size: 1.5rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: var(--text);
+}
+
+.content {
+  padding: 1.5rem;
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+}
+
+.content h3 {
+  margin: 1.25rem 0 0.5rem;
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: var(--text);
+}
+
+.content h3:first-child {
+  margin-top: 0;
+}
+
+.content p,
+.content ul {
+  margin: 0 0 0.75rem;
+  line-height: 1.65;
+  color: var(--text-muted);
+}
+
+.content ul {
+  padding-left: 1.5rem;
+}
+
+.content li {
+  margin-bottom: 0.5rem;
+}
+
+.content strong {
+  color: var(--text);
+  font-weight: 600;
+}

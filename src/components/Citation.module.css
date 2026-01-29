@@ -1,0 +1,15 @@
+.sup {
+  font-size: 0.75em;
+  font-weight: 600;
+  margin-left: 0.15em;
+  vertical-align: baseline;
+}
+
+.link {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+.link:hover {
+  text-decoration: underline;
+}

@@ -1,0 +1,99 @@
+.section {
+  scroll-margin-top: 4rem;
+}
+
+.title {
+  margin: 0 0 1rem;
+  font-size: 1.5rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: var(--text);
+}
+
+.wrap {
+  overflow-x: auto;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--bg-card);
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+}
+
+.thBtn {
+  padding: 0.5rem 0.25rem;
+  font-weight: 600;
+  text-align: left;
+  background: none;
+  border: none;
+  color: var(--text);
+  cursor: pointer;
+}
+
+.thBtn:hover {
+  color: var(--accent);
+}
+
+thead th {
+  padding: 0.75rem 1rem;
+  background: var(--bg-th);
+  color: var(--text-muted);
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+tbody tr {
+  border-top: 1px solid var(--border);
+}
+
+tbody tr:hover {
+  background: var(--bg-hover);
+}
+
+td {
+  padding: 0.75rem 1rem;
+  color: var(--text-muted);
+}
+
+.cellSector {
+  font-weight: 500;
+  color: var(--text);
+}
+
+.profileBadge {
+  display: inline-block;
+  padding: 0.2rem 0.5rem;
+  font-size: 0.75rem;
+  border-radius: 6px;
+  background: var(--badge-bg);
+  color: var(--text-muted);
+}
+
+.profileBadge[data-profile="technical"] {
+  background: var(--badge-tech);
+  color: var(--badge-tech-fg);
+}
+
+.profileBadge[data-profile="business"] {
+  background: var(--badge-biz);
+  color: var(--badge-biz-fg);
+}
+
+.profileBadge[data-profile="public"] {
+  background: var(--badge-pub);
+  color: var(--badge-pub-fg);
+}
+
+.profileBadge[data-profile="trades"] {
+  background: var(--badge-trades);
+  color: var(--badge-trades-fg);
+}
+
+.profileBadge[data-profile="frontline"] {
+  background: var(--badge-front);
+  color: var(--badge-front-fg);
+}
