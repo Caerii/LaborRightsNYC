@@ -18,9 +18,31 @@ export function PolicySimulator() {
 
   return (
     <section id="policy" className={styles.section}>
-      <h2 className={styles.title}>5-hour cap: who exceeds it?</h2>
+      <h2 className={styles.title}>The policy proposal</h2>
+
+      <div className={styles.proposalBlock}>
+        <p className={styles.proposalIntro}>
+          We propose three elements. The exact numbers and implementation are <strong>subject to change</strong> as part of an ongoing discussion—but the current status quo is not acceptable. This framework could also be adopted by other cities.
+        </p>
+        <ol className={styles.proposalList}>
+          <li>
+            <strong>5-hour cap:</strong> No more than {CAP_HOURS} cumulative hours of interview or process time per candidate—including live interviews, prep, timed assessments, and take-home projects—unless the employer compensates the candidate.
+          </li>
+          <li>
+            <strong>Compensation:</strong> Any time beyond {CAP_HOURS} hours must be paid at least at minimum wage (e.g. ${NYC_MIN_WAGE_2026}/hr in NYC<Citation num={7} />).
+          </li>
+          <li>
+            <strong>Transparency:</strong> The compensation process hours should be legally shown alongside new job postings. After a grace period, employers would be required to disclose total estimated interview/process time and whether any of it is paid, so candidates know what they’re signing up for (similar to total compensation disclosure).
+          </li>
+        </ol>
+        <p className={styles.ongoingNote}>
+          This proposal is a working draft. We are still discussing what the cap, grace period, and enforcement should be. The goal is part of a broader labor reform: to stop unpaid labor extraction, put more balanced power back into people’s hands, and allow a more affordable work culture—in NYC and, where applicable, in other cities too.
+        </p>
+      </div>
+
+      <h3 className={styles.subtitle}>5-hour cap: who exceeds it?</h3>
       <p className={styles.intro}>
-        Under our proposed policy, interview processes are limited to <strong>{CAP_HOURS} cumulative hours</strong> unless employers compensate candidates at minimum wage (${NYC_MIN_WAGE_2026}/hr in NYC<Citation num={7} />). These are estimated hours per <em>interviewed</em> candidate by hiring profile<Citation num={3} />.
+        These are estimated hours per <em>interviewed</em> candidate by hiring profile<Citation num={3} />. Roles that often exceed 5 hours are where the cap would have the most impact.
       </p>
       <div className={styles.tableWrap}>
         <table className={styles.table}>

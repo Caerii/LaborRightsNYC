@@ -10,7 +10,7 @@ Compiled by **Alif Jakir**, **Eloise Yalovitser**, and **Sylas Horowitz** during
 
 ## What this is
 
-A group of New Yorkers is concerned that companies exploit job seekers with unnecessarily long interview processes—multiple rounds, take-home projects, and timed assessments—that add up to hours or days of unpaid work. This site is an **interactive explainer** that:
+We are interested in a **labor reform movement** that puts more balanced power back into people’s hands and allows a more affordable work culture. A group of New Yorkers is concerned that companies exploit job seekers with unnecessarily long interview processes—multiple rounds, take-home projects, and timed assessments—that add up to hours or days of unpaid work. This site is an **interactive explainer** that:
 
 - Estimates how much candidate time (and dollar value) is extracted each year across NYC sectors
 - Breaks down the numbers by industry and hiring profile (frontline, technical, business, etc.)
@@ -21,9 +21,13 @@ A group of New Yorkers is concerned that companies exploit job seekers with unne
 
 ## The policy proposal
 
-- **Cap:** No more than **5 cumulative hours** of interview or process time per candidate—including live interviews, prep, timed assessments, and take-home projects—unless the employer compensates the candidate.
-- **Compensation:** Any time beyond 5 hours must be paid at least at NYC minimum wage ($17/hr as of Jan 2026).
-- **Transparency:** After a grace period, job postings would be required to disclose total estimated interview time and any unpaid work, similar to total compensation disclosure.
+This proposal is **subject to change** and part of an **ongoing discussion**—the current status quo is not acceptable, and the same framework could be applied in other cities. Three elements:
+
+1. **5-hour cap:** No more than 5 cumulative hours of interview or process time per candidate—including live interviews, prep, timed assessments, and take-home projects—unless the employer compensates the candidate.
+2. **Compensation:** Any time beyond 5 hours must be paid at least at minimum wage (e.g. $17/hr in NYC as of Jan 2026).
+3. **Transparency:** **The compensation process hours should be legally shown alongside new job postings.** After a grace period, employers would be required to disclose total estimated interview/process time and whether any of it is paid, so candidates know what they’re signing up for (similar to total compensation disclosure).
+
+Exact cap, grace period, and enforcement are still under discussion; the goal is to stop unpaid labor extraction and make hiring fairer in NYC and, where applicable, elsewhere.
 
 ---
 
