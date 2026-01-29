@@ -71,3 +71,18 @@
 .footer p {
   margin: 0;
 }
+
+.footerAttribution {
+  margin-top: 0.5rem;
+  font-size: 0.8rem;
+  opacity: 0.9;
+}
+
+.footerAttribution a {
+  color: var(--nyc-orange);
+  text-decoration: none;
+}
+
+.footerAttribution a:hover {
+  text-decoration: underline;
+}

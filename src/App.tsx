@@ -72,6 +72,10 @@ function App() {
       </main>
       <footer className={styles.footer}>
         <p>Labor Rights NYC — Evidence and data for reforming interview labor extraction.</p>
+        <p className={styles.footerAttribution}>
+          Compiled by Alif Jakir, Eloise Yalovitser, Sylas Horowitz during a discussion about labor rights.{' '}
+          <a href="https://github.com/Caerii/LaborRightsNYC" target="_blank" rel="noopener noreferrer">Source on GitHub</a> · MIT Licensed
+        </p>
       </footer>
     </div>
   );
